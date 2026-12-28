@@ -178,9 +178,17 @@ open_to: Internships, Data Analytics / ML roles & collaborative projects
 ## 📈 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Om-Soni-9773&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B132B&amp;title_color=38BDF8&amp;icon_color=34D399&amp;text_color=E2E8F0&amp;ring_color=6366F1&amp;include_all_commits=true&amp;count_private=false" alt="Om Soni GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Om-Soni-9773&amp;layout=compact&amp;hide_border=true&amp;bg_color=0B132B&amp;title_color=38BDF8&amp;text_color=E2E8F0&amp;langs_count=6" alt="Top Languages" />
+
+  <img height="180"
+       src="./profile/stats.svg"
+       alt="Om Soni GitHub Stats" />
+
+  <img height="180"
+       src="./profile/top-langs.svg"
+       alt="Top Languages" />
+
 </div>
+
 
 <br />
 
