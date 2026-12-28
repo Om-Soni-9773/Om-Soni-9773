@@ -177,19 +177,6 @@ open_to: Internships, Data Analytics / ML roles & collaborative projects
 
 ## 📈 GitHub Analytics
 
-<div align="center">
-
-  <img height="180"
-       src="./profile/stats.svg"
-       alt="Om Soni GitHub Stats" />
-
-  <img height="180"
-       src="./profile/top-langs.svg"
-       alt="Top Languages" />
-
-</div>
-
-
 <br />
 
 <div align="center">
