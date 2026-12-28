@@ -42,9 +42,8 @@ focus:
   - Building end-to-end apps with Streamlit, Android & PHP/MySQL
 currently_exploring: Predictive analytics pipelines & interactive data dashboards
 open_to: Internships, Data Analytics / ML roles & collaborative projects
-# TODO: Uncomment & fill in your education / portfolio / email from LinkedIn:
-# education: Your Degree — Your University (Year)
-# email: your-email@example.com
+# education: B.Tech in Computer Science — Indus University (4th)
+# email: omsoni9773@gmail.com 
 ```
 
 <img width="100%" src="./assets/divider.svg" alt="" />
