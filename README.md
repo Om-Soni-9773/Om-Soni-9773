@@ -174,21 +174,6 @@ open_to: Internships, Data Analytics / ML roles & collaborative projects
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
-## 📈 GitHub Analytics
-
-<br />
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Om-Soni-9773&amp;hide_border=true&amp;background=0B132B&amp;ring=38BDF8&amp;fire=34D399&amp;currStreakLabel=38BDF8&amp;sideLabels=CBD5E1&amp;currStreakNum=F8FAFC&amp;sideNums=F8FAFC&amp;dates=64748B&amp;stroke=1E293B" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Om-Soni-9773&amp;bg_color=0B132B&amp;color=CBD5E1&amp;line=38BDF8&amp;point=34D399&amp;area=true&amp;area_color=1E3A8A&amp;hide_border=true&amp;radius=12&amp;custom_title=Contribution%20Activity%20Graph" alt="Om Soni Contribution Activity Graph" />
-</div>
-
-<img width="100%" src="./assets/divider.svg" alt="" />
 
 ## 📫 Let's Connect
 
